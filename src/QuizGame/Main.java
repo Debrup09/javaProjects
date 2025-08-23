@@ -6,6 +6,6 @@ public class Main {
     public static void main(String[] args) {
         QuestionService service = new QuestionService();
         service.playQuiz();
-        System.out.println("Congrats you won " + service.prizeMoney() + "$");
+        System.out.println("Congrats you got " + service.correctAns() + " answers correct and won " + service.prizeMoney() + "$");
     }
 }

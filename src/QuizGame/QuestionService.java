@@ -32,6 +32,16 @@ public class QuestionService {
         return "Out of Budget!";
     }
 
+    public int count = 0;
+    public int correctAns() {
+        for (int i=0; i< questions.length; i++) {
+            if (questions[i].getAnswer().equals(ans[i])) {
+                count++;
+            }
+        }
+        return count;
+    }
+
     public void playQuiz() {
         int i=0;
         for (Question q : questions) {
@@ -42,10 +52,6 @@ public class QuestionService {
             System.out.println("Your Choice: ");
             ans[i] = sc.nextLine();
             i++;
-        }
-
-        for (String a : ans ) {
-            System.out.print(a + "\t");
         }
     }
 
